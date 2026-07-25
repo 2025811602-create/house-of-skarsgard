@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolbjörn Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' & Era (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <img src="IMG/kolbmain.jpg" class="stellan-bg-img" alt="Kolbjörn Skarsgård">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#filmography">Filmography and Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Kolbjörn Skarsgård • born 2012</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <img src="IMG/kolbabout.jpg" alt="Kolbjörn Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Kolbjörn Skarsgård is a Swedish child actor and the youngest son of acclaimed actor Stellan Skarsgård. Known for his natural screen presence and early talent, he has built a career performing in Swedish television and streaming productions. His work in acclaimed series and dark fantasy projects has established him as the newest rising talent of the Skarsgård family.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Kolbjörn Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">August 2012</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Stockholm, Sweden</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">Swedish</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Actor</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">2022–present</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">roles in Clark, Kenny Starfighter, and Blood Cruise</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="filmography" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal">Filmography and Career Highlights</h2>
+            
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 40px;">
+                <h3 class="era-year">2020s</h3>
+                
+                <p class="era-description">
+                    During the 2020s, Kolbjörn Skarsgård began building his own path as a child actor by stepping into screen roles across Swedish television and international streaming platforms. He kicked off the decade making his acting debut in the Netflix series Clark (2022), playing young Clark Olofsson alongside his older brother Bill Skarsgård. He further showcased his screen range that same year by portraying Milo in the rebooted sci-fi series Kenny Starfighter (2022). Moving deeper into the decade, Skarsgård expanded his footprint with roles in the film Neon (2024) and anchored his first leading role as Walter in the horror series Blood Cruise (Färjan, 2025). By the middle of the decade, he had established himself as a promising young talent successfully navigating his family's creative legacy.
+                </p>
+
+                <div class="stellan-about-container">
+                    <div class="stellan-about-image-wrapper">
+                        <div class="stellan-portrait-frame">
+                            <img src="IMG/kolbtwenties.jpg" alt="Kolbjörn Skarsgård 2020s">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box">
+                        <p class="era-highlight-quote" style="font-size: 1.85rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            He focused primarily on establishing his early acting career during the 2020s, choosing to build a screen foundation through roles in Clark, Kenny Starfighter, and Blood Cruise. His breakthrough recognition would follow as he expanded his footprint across streaming and television, proving his capability as a promising young performer.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galeri 3 Gambar Mengikut Kelas Skewed Gallery CSS Anda -->
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/kolbclark.jpg" alt="Clark">
+                        </div>
+                        <p class="img-caption">Clark</p>
+                    </div>
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/kolbkenny.jpg" alt="Kenny Starfighter">
+                        </div>
+                        <p class="img-caption">Kenny Starfighter</p>
+                    </div>
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/kolblood.jpg" alt="Blood Cruise">
+                        </div>
+                        <p class="img-caption">Blood Cruise</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Kembali ke Atas (Back to Top) dengan Kelas Reveal & ID -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn" id="backToTopBtn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript untuk Scroll Reveal & Butang Back to Top -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Logik untuk Animasi Reveal
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+
+            // 2. Logik untuk Butang Back to Top (Skrol ke atas secara lancar)
+            const backToTopBtn = document.getElementById("backToTopBtn");
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

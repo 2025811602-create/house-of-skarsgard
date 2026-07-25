@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Megan Everett-Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' & Era (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <img src="IMG/meganmain.jpg" class="stellan-bg-img" alt="Megan Everett-Skarsgård" style="object-position: center top;">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#filmography">Filmography and Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Megan Everett-Skarsgård • born 1976</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <img src="IMG/meganabout.jpg" alt="Megan Everett-Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Megan Everett-Skarsgård is a German film producer, screenwriter, and published children's book author. Known for her creative work behind the scenes, she has contributed to notable projects such as <em>German Autumn</em> and the film <em>What Remains</em>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Megan Everett-Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">March 3, 1976</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Zanesville, Ohio</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">German</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Film producer, screenwriter, and a published children's book author</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">Late 2000s – Present</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Children</span>
+                <span class="detail-value">2</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">Her work producing and writing projects such as German Autumn and the film What Remains</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="filmography" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal" style="border-bottom: 1px solid #2a2a2a; padding-bottom: 20px;">Filmography and Career Highlights</h2>
+            
+            <!-- Era 2000s -->
+            <div class="era-block reveal">
+                <h3 class="era-year">2000s</h3>
+                
+                <p class="era-description" style="text-align: center; margin-bottom: 60px; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    During the 2000s, Megan Everett began building her career behind the scenes in the entertainment industry, focusing on writing, producing, and developing creative projects. Rather than pursuing a career in front of the camera, she chose to work in storytelling and production, where she developed her skills as a screenwriter and creative professional. In 2009, she married Stellan Skarsgård, becoming part of the internationally recognized Skarsgård family. While maintaining a relatively private life, she continued to pursue her passion for writing and filmmaking, laying a strong foundation for the screenwriting, producing, and publishing work she would undertake in the following decade.
+                </p>
+
+                <div class="stellan-about-container" style="width: 100%; max-width: 100%; height: auto; padding: 0; gap: 70px; margin-top: 20px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 320px;">
+                            <img src="IMG/meganhusband.jpg" alt="Megan Everett-Skarsgård with husband Stellan Skarsgård">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="flex: 1.4; max-width: none;">
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.5; color: #ffffff; letter-spacing: -0.3px;">
+                            Although Megan Everett Skarsgård is part of one of Sweden's most famous acting families, she has chosen to build her career behind the scenes. Rather than acting, she focuses on screenwriting, producing, and storytelling, contributing to the entertainment industry from a creative perspective.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2010s -->
+            <div class="era-block reveal" style="margin-top: 100px;">
+                <h3 class="era-year">2010s</h3>
+                
+                <p class="era-description" style="text-align: center; margin-bottom: 60px; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    During the 2010s, Megan Everett continued to establish herself as a creative professional behind the scenes, focusing on screenwriting, producing, and storytelling. Rather than pursuing a career in front of the camera, she dedicated her time to developing original creative projects and expanding her work within the entertainment industry. In 2013, she served as the producer of the short documentary <em>Behind the Scenes: The Filming of Bye</em>, gaining valuable experience in film production. Alongside her work in film, Megan also explored children's literature by publishing Swedish children's books, demonstrating her passion for storytelling across different creative mediums. Throughout the decade, she maintained a relatively private public profile while steadily building a career based on creativity, writing, and production, laying the groundwork for the larger projects she would undertake in the years that followed.
+                </p>
+
+                <div class="stellan-about-container" style="width: 100%; max-width: 100%; height: auto; padding: 0; gap: 70px; margin-top: 20px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 320px;">
+                            <img src="IMG/meganten.jpg" alt="Megan Everett-Skarsgård creative setup">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="flex: 1.4; max-width: none;">
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.5; color: #ffffff; letter-spacing: -0.3px;">
+                            Rather than pursuing fame in front of the camera, Megan Everett chose to express her creativity through writing and production. Her work reflects a passion for storytelling, allowing her to contribute to the entertainment industry from behind the scenes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galeri Condong untuk Imej Seterusnya -->
+                <div class="skewed-gallery" style="margin-top: 70px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/meganstellan.jpg" alt="Stellan Skarsgård">
+                        </div>
+                        <span class="img-caption">Stellan Skarsgård</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/meganbook.jpg" alt="Children's Books by Megan Everett-Skarsgård">
+                        </div>
+                        <span class="img-caption">Children's Books</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/megansuper.jpg" alt="Published Literary Works">
+                        </div>
+                        <span class="img-caption">Literary Works</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 100px;">
+                <h3 class="era-year">2020s</h3>
+                
+                <p class="era-description" style="text-align: center; margin-bottom: 60px; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    During the 2020s, Megan Everett continued to expand her career as a screenwriter and producer, earning recognition for her work behind the scenes in the film industry. In 2022, she co-wrote the Swedish drama <em>What Remains</em>, a critically acclaimed film starring Stellan and Gustaf Skarsgård, showcasing her talent for crafting compelling and emotionally driven stories. She also continued developing new projects, including <em>Fisher of Souls</em> (TBA) and <em>German Autumn</em> (TBA), further establishing herself as a creative force in screenwriting and film production. While maintaining a private public profile, Megan remained committed to storytelling across film and literature, building a career defined by creativity, collaboration, and meaningful narratives. Her work throughout the decade has demonstrated her dedication to producing thoughtful stories and contributing to the entertainment industry from behind the camera.
+                </p>
+
+                <div class="stellan-about-container" style="width: 100%; max-width: 100%; height: auto; padding: 0; gap: 70px; margin-top: 20px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 320px;">
+                            <img src="IMG/meganwhat.jpg" alt="What Remains movie poster">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="flex: 1.4; max-width: none;">
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.5; color: #ffffff; letter-spacing: -0.3px;">
+                            She focused primarily on elevating her production and casting expertise during the 2020s, choosing to build a powerful creative foundation entirely behind the camera. Her breakthrough recognition would follow as she advanced to a full casting director, proving her capability as a trusted, essential force behind major international streaming hits.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Kembali ke Atas (Back to Top) dengan Kelas Reveal & ID -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn" id="backToTopBtn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript untuk Scroll Reveal & Butang Back to Top -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Logik untuk Animasi Reveal
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+
+            // 2. Logik untuk Butang Back to Top (Skrol ke atas secara lancar)
+            const backToTopBtn = document.getElementById("backToTopBtn");
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

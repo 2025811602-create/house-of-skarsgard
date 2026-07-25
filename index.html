@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House of Skarsgård</title>
+    <link href="CSS/homepage.css" rel="stylesheet" type="text/css">
+    <style>
+        /* ==========================================
+            ANIMASI SCROLL REVEAL
+            ========================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            will-change: opacity, transform;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==========================================
+            KESAN ZOOM HOVER (GAYA A24) UNTUK GAMBAR
+            ========================================== */
+        .family-image-frame,
+        .about-image-frame {
+            overflow: hidden !important; /* Memastikan imej tidak terkeluar kotak */
+        }
+
+        .family-image-frame img,
+        .about-image-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1) !important;
+        }
+
+        .family-image-frame:hover img,
+        .about-image-frame:hover img {
+            transform: scale(1.06) !important; /* Zum masuk 6% dengan lancar */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Utama / Hero Section -->
+    <section id="home" class="hero-section">
+        <!-- Bekas Gambar Latar Belakang -->
+        <div class="bg-container">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/stellan.png" class="bg-img default-bg" alt="Stellan Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/alex.jpg" class="bg-img alex-bg" alt="Alexander Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/gustaf.jpg" class="bg-img gustaf-bg" alt="Gustaf Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/bill.png" class="bg-img bill-bg" alt="Bill Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/valter.png" class="bg-img valter-bg" alt="Valter Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/eija.jpg" class="bg-img eija-bg" alt="Eija Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/megan.jpg" class="bg-img megan-bg" alt="Megan Everett Skarsgård">
+            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/kolbjorn.jpg" class="bg-img kolbjorn-bg" alt="Kolbjörn Skarsgård">
+        </div>
+
+        <!-- Navigasi Atas -->
+        <nav>
+            <div>
+                <a href="#home">Home</a>
+                <a href="#the-family">The Family</a>
+            </div>
+
+            <h1>House of Skarsgård</h1>
+
+            <div>
+                <a href="#gallery">Gallery</a>
+                <a href="#about">About</a>
+            </div>
+        </nav>
+
+        <!-- Senarai Nama -->
+        <main>
+            <div class="person-stellan">
+                <a href="stellan.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Stellan Skarsgård</span>
+                    <sup>1951</sup>
+                </a>
+            </div>
+
+            <div class="person-alex">
+                <a href="alexander.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Alexander Skarsgård</span>
+                    <sup>1976</sup>
+                </a>
+            </div>
+
+            <div class="person-gustaf">
+                <a href="gustaf.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Gustaf Skarsgård</span>
+                    <sup>1980</sup>
+                </a>
+            </div>
+
+            <div class="person-bill">
+                <a href="bill.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Bill Skarsgård</span>
+                    <sup>1990</sup>
+                </a>
+            </div>
+
+            <div class="person-valter">
+                <a href="valter.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Valter Skarsgård</span>
+                    <sup>1995</sup>
+                </a>
+            </div>
+
+            <div class="person-eija">
+                <a href="eija.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Eija Skarsgård</span>
+                    <sup>1992</sup>
+                </a>
+            </div>
+
+            <div class="person-megan">
+                <a href="megan.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Megan Everett Skarsgård</span>
+                    <sup>1976</sup>
+                </a>
+            </div>
+
+            <div class="person-kolbjorn">
+                <a href="kolbjorn.html" style="text-decoration: none; color: inherit; display: flex; align-items: flex-start;">
+                    <span>Kolbjörn Skarsgård</span>
+                    <sup>2012</sup>
+                </a>
+            </div>
+        </main>
+    </section>
+
+    <!-- Seksyen The Family -->
+    <section id="the-family" class="family-section">
+        <h2 class="reveal">The Family</h2>
+        <div class="family-content">
+            <div class="family-image-frame reveal">
+                <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/family.jpg" alt="Skarsgård Family">
+            </div>
+            <div class="family-text reveal">
+                <p>More than a family of actors, the Skarsgårds represent decades of storytelling, unforgettable performances, and artistic influence. Their legacy continues to shape contemporary cinema across generations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Gallery -->
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-header reveal">
+            <h2>Gallery</h2>
+            <h3>An archive of moments.</h3>
+            <p>From intimate family portraits to unforgettable performances, each photograph reflects a chapter in the Skarsgård family's evolving story.</p>
+        </div>
+
+        <div class="gallery-slider">
+            <div class="gallery-track">
+                
+                <!-- SET 1 -->
+                <div class="gallery-grid-layout">
+                    <div class="gallery-card card-tall-left">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%202.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack">
+                        <div class="gallery-card card-sq-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%201.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-sq-bottom">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%205.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                    <div class="gallery-card card-tall-center">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%203.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack">
+                        <div class="gallery-card card-wide-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%204.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-portrait-mid">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%206.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                    <div class="gallery-card card-wide-bottom-left">
+                        <img src="IMG/skarsgardfamily.jpg" alt="Skarsgård Family Gallery">
+                    </div>
+                    <div class="gallery-card card-sq-bottom-mid">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%209.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack card-right-bottom-stack">
+                        <div class="gallery-card card-small-right-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%207.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-small-right-bottom">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily10.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SET 2 -->
+                <div class="gallery-grid-layout" aria-hidden="true">
+                    <div class="gallery-card card-tall-left">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%202.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack">
+                        <div class="gallery-card card-sq-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%201.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-sq-bottom">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%205.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                    <div class="gallery-card card-tall-center">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%203.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack">
+                        <div class="gallery-card card-wide-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%204.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-portrait-mid">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%206.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                    <div class="gallery-card card-wide-bottom-left">
+                        <img src="IMG/skarsgardfamily.jpg" alt="Skarsgård Family Gallery">
+                    </div>
+                    <div class="gallery-card card-sq-bottom-mid">
+                        <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%209.jpg" alt="Gallery Image">
+                    </div>
+                    <div class="gallery-col-stack card-right-bottom-stack">
+                        <div class="gallery-card card-small-right-top">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily%207.jpg" alt="Gallery Image">
+                        </div>
+                        <div class="gallery-card card-small-right-bottom">
+                            <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/thefamily10.jpg" alt="Gallery Image">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="about-section">
+        <h2 class="reveal">About</h2>
+        <div class="about-content">
+            <div class="about-image-frame reveal">
+                <img src="file:///C:/Users/User/OneDrive/Desktop/skarsgard%20family/skarsgard%20family/img/married.jpg" alt="Stellan Skarsgård Wedding">
+            </div>
+            <div class="about-text reveal">
+                <p>Every family has a story.<br>
+                The Skarsgård family's story is one<br>
+                of creativity, dedication, and<br>
+                artistic excellence. Spanning<br>
+                multiple generations, their work<br>
+                has influenced audiences around<br>
+                the world through film, television,<br>
+                and the arts.<br><br>
+                This archive preserves those<br>
+                moments in one place—bringing<br>
+                together portraits, performances,<br>
+                milestones, and memories.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKRIP JAVASCRIPT UNTUK SCROLL REVEAL -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const revealElements = document.querySelectorAll('.reveal');
+            revealElements.forEach(el => observer.observe(el));
+        });
+    </script>
+
+</body>
+</html>

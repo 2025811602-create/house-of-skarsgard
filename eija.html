@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eija Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' & Era (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero / Bahagian Atas Sekali (Muka Depan Page Eija Skarsgård) -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <!-- Gambar utama muka depan Eija Skarsgård -->
+            <img src="IMG/eijamain.jpg" class="stellan-bg-img" alt="Eija Skarsgård">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#highlights">Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Eija Skarsgård • born 1992</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <!-- Potret Hitam Putih Eija Skarsgård -->
+                    <img src="IMG/eijabout.jpg" alt="Eija Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Eija Skarsgård is a Swedish casting director, former model, and the only daughter of acclaimed actor Stellan Skarsgård. Known for her work behind the camera, she has built a career in the film industry after stepping away from modeling. While the rest of the Skarsgård family is best known for acting, Eija has contributed to the industry through casting and creative production, making her an important part of the family's artistic legacy.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Eija Lo Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">February 27, 1992</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Stockholm, Sweden</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">Swedish</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Actor, casting director, model</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">2006 to 2010</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Children</span>
+                <span class="detail-value">1</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">famous Swedish acting dynasty and for her career behind the camera like Lust</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="highlights" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal">Filmography and Career Highlights</h2>
+            
+            <!-- Era 2000s -->
+            <div class="era-block reveal">
+                <h3 class="era-year">2000s</h3>
+                <p class="era-description">
+                    During the 2000s, Eija Skarsgård carved out her own distinct path by balancing a budding presence in the fashion industry with a focus on her youth and personal development. She kicked off the decade navigating life within her prominent, multi-generational creative family before stepping directly into the public eye as a teenager. After being discovered by an agency at a film premiere, she showcased her versatility by transitioning into professional modeling, building a solid foundation through commercial work and magazine features. On the runway, Skarsgård reached a new peak of industry recognition by participating in high-profile events like Stockholm Fashion Week 2008. By the end of the decade, after establishing her own unique identity outside of her family's acting legacy, she chose to step back from the camera, leaving a lasting impression as a strong independent presence before pivoting to successful behind-the-scenes entertainment roles in the years that followed.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/eijamodel.jpg" alt="Eija Skarsgård Model Editorial" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks di sebelah gambar dibesarkan kepada 1.85rem -->
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            She focused primarily on completing her education during the 2000s, choosing to build a quiet personal foundation rather than pursuing major industry accolades. Her breakthrough recognition as a professional model would follow at the end of the decade, right before she transitioned into a successful behind-the-scenes creative career.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galeri Skew untuk Era 2000s Eija -->
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/fashionweek.jpg" alt="Stockholm Fashion Week" style="object-position: top center;">
+                        </div>
+                        <span class="img-caption">Stockholm Fashion Week</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/model.jpg" alt="Model Portfolio" style="object-position: center top;">
+                        </div>
+                        <span class="img-caption">Model Portfolio</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/fashion.jpg" alt="Fashion Editorial" style="object-position: center top;">
+                        </div>
+                        <span class="img-caption">Fashion Editorial</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2010s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2010s</h3>
+                <p class="era-description">
+                    During the 2010s, Eija Skarsgård carved out her own distinct path by balancing a successful career behind the scenes in the entertainment industry with her professional life outside of the spotlight. She kicked off the decade by fully transitioning away from modeling, choosing to build a solid foundation in night club management and hospitality in Stockholm. She further showcased her versatility by working behind the camera as a casting assistant and production crew member on various Swedish television and film projects. By the end of the decade, after firmly establishing her own unique professional identity completely independent of her family's on-screen legacy, she had become widely recognized by peers as a dedicated and capable creative force behind the scenes.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/eijanow.jpg" alt="Eija Skarsgård Now" style="width: 100%; height: auto; display: block; object-fit: cover; object-position: top center;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks di sebelah gambar dibesarkan kepada 1.85rem -->
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            She focused primarily on establishing her professional independence during the 2010s, choosing to build a quiet foundation behind the scenes rather than on-screen. Her breakthrough recognition would follow as she transitioned from modeling into production, proving her capability as a dedicated creative force behind the camera.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galeri Skew untuk Era 2010s Eija -->
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijasibling.jpg" alt="Skarsgård Family and Siblings" style="object-position: top center;">
+                        </div>
+                        <span class="img-caption">Family & Siblings</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijaten.jpg" alt="Eija Skarsgård Events" style="object-position: center top;">
+                        </div>
+                        <span class="img-caption">Public Appearances</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijahusband.jpg" alt="Eija Skarsgård with Husband" style="object-position: center top;">
+                        </div>
+                        <span class="img-caption">Personal Life</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2020s</h3>
+                <p class="era-description">
+                    During the 2020s, Eija Skarsgård carved out her own distinct path by balancing her career behind the scenes in entertainment with her life outside of the spotlight. She kicked off the decade by working in the casting department for high-profile series like Netflix's Young Royals (2021–2024) and Lust (2022). She reached a new peak of industry recognition by advancing to a full casting director role for the series Halva halva (2024) and working on prominent dramas like Deliver Me. By the middle of the decade, after expanding her behind-the-scenes footprint, she had become widely recognized as a dedicated creative force capable of effortlessly navigating major streaming hits.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/eijatwenties.jpg" alt="Eija Skarsgård 2020s" style="width: 100%; height: auto; display: block; object-fit: cover; object-position: top center;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks di sebelah gambar dibesarkan kepada 1.85rem -->
+                        <p style="font-size: 1.85rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            She focused primarily on elevating her production and casting expertise during the 2020s, choosing to build a powerful creative foundation entirely behind the camera. Her breakthrough recognition would follow as she advanced to a full casting director, proving her capability as a trusted, essential force behind major international streaming hits.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Galeri Skew untuk Era 2020s Eija -->
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijaroyal.jpg" alt="Young Royals Casting" style="object-position: center center;">
+                        </div>
+                        <span class="img-caption">Young Royals</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijalust.jpg" alt="Lust Project" style="object-position: center center;">
+                        </div>
+                        <span class="img-caption">Lust</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/eijahalva.jpg" alt="Halva halva Casting" style="object-position: center center;">
+                        </div>
+                        <span class="img-caption">Halva halva</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Kembali ke Atas (Back to Top) dengan Kelas Reveal & ID -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn" id="backToTopBtn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript untuk Scroll Reveal & Butang Back to Top -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Logik untuk Animasi Reveal
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+
+            // 2. Logik untuk Butang Back to Top (Skrol ke atas secara lancar)
+            const backToTopBtn = document.getElementById("backToTopBtn");
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

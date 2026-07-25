@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valter Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' & Era (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero / Bahagian Atas Sekali -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <img src="IMG/valtermain.jpg" class="stellan-bg-img" alt="Valter Skarsgård">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#filmography">Filmography and Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Valter Skarsgård • born 1995</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <img src="IMG/valterblack.jpg" alt="Valter Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Valter Skarsgård is a Swedish actor and the youngest son of acclaimed actor Stellan Skarsgård. Known for his natural charisma and versatile performances, he has built a career in both Swedish and international film and television. His work across drama, thriller, and fantasy genres has established him as one of the rising talents of the Skarsgård family.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Valter Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">25 October 1995</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Stockholm, Sweden</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">Swedish</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Actor</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">2003–Present</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">Lords of Chaos, Funhouse, Katla, Börje – The Journey</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="filmography" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal">Filmography and Career Highlights</h2>
+            
+            <!-- Era 2000s -->
+            <div class="era-block reveal">
+                <h3 class="era-year">2000s</h3>
+                <p class="era-description">
+                    During the 2000s, Valter Skarsgård solidified his reputation as a transformative actor by balancing uncompromising arthouse cinema with massive blockbusters and peak television. He kicked off the decade by starring in the Swedish drama Details (2003) before anchoring the historical epic Arn: The Knight Templar (2007). He further showcased his film range, accumulating a total of 3 movies at this time, in the acclaimed feature Arn – The Kingdom at Road’s End (2008). On television, Skarsgård reached a new peak of critical acclaim by bringing a memorable, natural energy to his earliest screen appearances. By the end of the decade, after establishing his multi-generational family legacy in Swedish cinema, he had become widely recognized as a towering presence capable of effortlessly drifting between massive commercial hits and bold independent storytelling.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/valterabout.jpg" alt="Valter Skarsgård Editorial" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks dibesarkan kepada 1.6rem -->
+                        <p style="font-size: 1.6rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            He focused primarily on completing his education during the 2000s, choosing to build a quiet artistic foundation through his 3 early movie roles rather than pursuing major industry accolades. His breakthrough recognition, including starring roles in major Swedish television series and international film projects, would follow shortly after as he transitioned into a full-time acting career in the next decade.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/detail.jpg" alt="Details (2003)">
+                        </div>
+                        <span class="img-caption">Details (2003)</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/valterarn.png" alt="Arn: The Knight Templar">
+                        </div>
+                        <span class="img-caption">Arn: The Knight Templar</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2010s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2010s</h3>
+                <p class="era-description">
+                    During the 2010s, Valter Skarsgård solidified his reputation as a transformative actor by balancing uncompromising arthouse cinema with massive blockbusters and peak television. He kicked off the decade by landing his first major lead cinema role in the thriller IRL (2013) before anchoring the acclaimed psychological drama Ravens (2017). He further showcased his film range in diverse genre projects like Lords of Chaos (2018), Funhouse (2019), and Don't Click (2019). On television, Skarsgård reached a new peak of critical acclaim as Lippi in the hit supernatural series Black Lake (2016–2018). By the end of the decade, after establishing himself internationally, he had become widely recognized as a towering presence capable of effortlessly drifting between massive commercial hits and bold independent storytelling.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/valteryoung.jpg" alt="Valter Skarsgård Young" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks dibesarkan kepada 1.6rem -->
+                        <p style="font-size: 1.6rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            He focused on building a solid independent and genre foundation during the 2010s rather than chasing major award circuits. However, his gripping performances in projects like the hit supernatural series Black Lake (2016–2018) and the biographical drama Lords of Chaos (2018) earned him widespread critical recognition and established him as a prominent rising talent internationally.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/irl.jpg" alt="IRL">
+                        </div>
+                        <span class="img-caption">IRL</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/raven.jpg" alt="Ravens">
+                        </div>
+                        <span class="img-caption">Ravens</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/lord.jpg" alt="Lords of Chaos">
+                        </div>
+                        <span class="img-caption">Lords of Chaos</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-top: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/fun.jpg" alt="Funhouse">
+                        </div>
+                        <span class="img-caption">Funhouse</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/click.jpg" alt="Don't Click">
+                        </div>
+                        <span class="img-caption">Don't Click</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/black.jpg" alt="Black Lake">
+                        </div>
+                        <span class="img-caption">Black Lake</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2020s</h3>
+                <p class="era-description">
+                    During the 2020s, Valter Skarsgård solidified his reputation as a transformative actor by balancing uncompromising arthouse cinema with massive blockbusters and peak television. He kicked off the decade by anchoring the acclaimed Netflix mystery series Katla (2021) before showcasing his screen range in diverse projects like the Netflix miniseries The Playlist (2022) and the action series STHLM Blackout (2024). On television, Skarsgård reached a new peak of critical acclaim in the legendary crime franchise Beck (2021–present) and for headlining Börje – The Journey of a Legend (2023) as ice hockey icon Börje Salming. By the middle of the decade, after expanding his international footprint, he had become widely recognized as a towering presence capable of effortlessly drifting between massive commercial hits and bold independent storytelling.
+                </p>
+
+                <div class="stellan-about-container" style="height: auto; padding: 40px 0 80px 0; gap: 70px;">
+                    <div class="stellan-about-image-wrapper" style="justify-content: flex-start;">
+                        <div class="stellan-portrait-frame" style="width: 330px; padding: 18px 18px 30px 18px;">
+                            <img src="IMG/valterphoto.jpg" alt="Valter Skarsgård Photo" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                        </div>
+                    </div>
+                    <div class="stellan-about-content-box" style="max-width: 560px; padding-top: 0;">
+                        <!-- Saiz teks dibesarkan kepada 1.6rem -->
+                        <p style="font-size: 1.6rem; font-weight: 700; line-height: 1.55; color: #ffffff;">
+                            He has earned a lot of critical praise for headlining projects like Börje – The Journey of a Legend and Katla, he didn't take home any big trophies during this period.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-top: 40px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/katla.jpg" alt="Katla">
+                        </div>
+                        <span class="img-caption">Katla</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/playlist.jpg" alt="The Playlist">
+                        </div>
+                        <span class="img-caption">The Playlist</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/out.jpg" alt="STHLM Blackout">
+                        </div>
+                        <span class="img-caption">STHLM Blackout</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/beck.jpg" alt="Beck">
+                        </div>
+                        <span class="img-caption">Beck</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="IMG/borje.jpg" alt="Börje – The Journey of a Legend">
+                        </div>
+                        <span class="img-caption">Börje – The Journey of a Legend</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Back to Top DENGAN Kelas Reveal -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn" id="backToTopBtn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript Lengkap (IntersectionObserver untuk Reveal + Smooth Scroll Back to Top) -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Logik untuk Animasi Reveal
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1 // Bila 10% elemen nampak dalam skrin, terus aktifkan animasi
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+
+            // 2. Logik untuk Butang Back to Top (Skrol ke atas secara lancar)
+            const backToTopBtn = document.getElementById("backToTopBtn");
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

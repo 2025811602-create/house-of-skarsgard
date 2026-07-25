@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stellan Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Kesan Zoom pada Bingkai Gambar Anugerah Setiap Era */
+        .award-portrait-frame-1980 {
+            overflow: hidden;
+        }
+        .award-portrait-frame-1980 img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .award-portrait-frame-1980:hover img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <img src="img/stellanhome.jpg" class="stellan-bg-img" alt="Stellan Skarsgård">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#filmography">Filmography and Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Stellan Skarsgård • born 1951</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <img src="img/potrait.jpg" alt="Stellan Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Stellan Skarsgård is a Swedish actor whose career spans more than 50 years across European and Hollywood cinema. Known for his powerful screen presence, he has appeared in a wide range of films from indie dramas to major blockbusters.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Stellan John Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">13 June 1951</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Gothenburg, Sweden</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">Swedish</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Actor</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">1968–Present</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Children</span>
+                <span class="detail-value">8</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">Good Will Hunting, Mamma Mia!, Pirates of the Caribbean, Marvel Cinematic Universe, Chernobyl, Dune</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="filmography" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal">Filmography and Career Highlights</h2>
+            
+            <!-- Era 1960s -->
+            <div class="era-block reveal">
+                <h3 class="era-year">1960s</h3>
+                <p class="era-description">
+                    Before his international success, Stellan Skarsgård began his acting career in the late 1960s. He made his professional debut in 1968 with the Swedish television series Bombi Bitt och jag, where his natural talent quickly gained attention. Starting his career at just 16 years old, Skarsgård became one of Sweden's most promising young actors. Throughout the remainder of the decade, he continued to build his experience in television and developed the skills that would shape his future as one of Scandinavia's most respected performers. This early success laid the foundation for a remarkable career spanning more than five decades in both European and Hollywood cinema.
+                </p>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/bombit.jpg" alt="Bombi Bitt och jag">
+                        </div>
+                        <span class="img-caption">Bombi Bitt och jag</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/young.jpg" alt="The Serpent's Way">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 1980s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">1980s</h3>
+                <p class="era-description">
+                    During the 1980s, Stellan Skarsgård emerged as one of Sweden's most accomplished actors through a series of critically acclaimed performances. His breakthrough came in 1982 with The Simple-Minded Murderer, for which he won the Silver Bear for Best Actor at the Berlin International Film Festival. Throughout the decade, The Serpent's Way (1986), Hip Hip Hurra! (1987), The Unbearable Lightness of Being (1988), and Täcknamn Coq Rouge (1989). His powerful performances and growing international presence established him as one of Scandinavia's leading actors and paved the way for his successful transition into Hollywood in the following decade.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/award.jpg" alt="Stellan Skarsgård Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>Won the Silver Bear for Best Actor at the Berlin International Film Festival for The Simple-Minded Murderer.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/thesimple.jpg" alt="The Simple-Minded Murderer">
+                        </div>
+                        <span class="img-caption">The Simple-Minded Murderer</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/theserpent.jpg" alt="The Serpent's Way">
+                        </div>
+                        <span class="img-caption">The Serpent's Way</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/hip.jpg" alt="Hip Hip Hurra!">
+                        </div>
+                        <span class="img-caption">Hip Hip Hurra!</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/The-Unbearable-Lightness-of-Being.jpg" alt="The Unbearable Lightness of Being">
+                        </div>
+                        <span class="img-caption">The Unbearable Lightness of Being</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/codan.jpg" alt="Täcknamn Coq Rouge">
+                        </div>
+                        <span class="img-caption">Täcknamn Coq Rouge</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 1990s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">1990s</h3>
+                <p class="era-description">
+                    During the 1990s, Stellan Skarsgård achieved international recognition and established himself as a respected actor in Hollywood. He appeared in acclaimed films such as The Hunt for Red October (1990), Good Evening, Mr. Wallenberg (1990), and The Ox (1991), before delivering a breakthrough performance in Breaking the Waves (1996), directed by Lars von Trier. His career reached new heights in 1997 with memorable roles in Good Will Hunting and Amistad, introducing him to a global audience. He continued his success with Ronin (1998) and the action thriller Deep Blue Sea (1999). By the end of the decade, Skarsgård had become one of the few Scandinavian actors to successfully balance acclaimed European cinema with major Hollywood productions.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/ninetees.jpg" alt="Stellan Skarsgård 1990s Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>Stellan Skarsgård won the prestigious Guldbagge Award (Sweden's top film honor) for Best Actor in 1990 for his dual leading roles in Codename Coq Rouge</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/thehunt.jpg" alt="The Hunt for Red October">
+                        </div>
+                        <span class="img-caption">The Hunt for Red October</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/goodevening.jpg" alt="Good Evening, Mr. Wallenberg">
+                        </div>
+                        <span class="img-caption">Good Evening, Mr. Wallenberg</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/theox.jpg" alt="The Ox">
+                        </div>
+                        <span class="img-caption">The Ox</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/breakingwaves.jpg" alt="Breaking the Waves">
+                        </div>
+                        <span class="img-caption">Breaking the Waves</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/goodwill.jpg" alt="Good Will Hunting">
+                        </div>
+                        <span class="img-caption">Good Will Hunting</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/amistad.jpg" alt="Amistad">
+                        </div>
+                        <span class="img-caption">Amistad</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/ronin.jpg" alt="Ronin">
+                        </div>
+                        <span class="img-caption">Ronin</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/deepblue.jpg" alt="Deep Blue Sea">
+                        </div>
+                        <span class="img-caption">Deep Blue Sea</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2000s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2000s</h3>
+                <p class="era-description">
+                    During the 2000s, Stellan Skarsgård strengthened his reputation as a versatile actor by balancing independent films with major Hollywood blockbusters. He kicked off the decade starring in the raw, critically acclaimed drama Aberdeen (2000), and quickly reunited with director Lars von Trier in Dancer in the Dark (2000) and Dogville (2003). He also starred in King Arthur (2004) before joining the globally successful Pirates of the Caribbean franchise as Bootstrap Bill Turner in Dead Man's Chest (2006) and At World's End (2007). In 2008, he reached an even wider audience with the hit musical Mamma Mia!, followed by Angels & Demons (2009). By the end of the decade, Skarsgård had become a familiar face in both prestigious dramas and internationally successful blockbuster franchises.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/twenties.jpg" alt="Stellan Skarsgård 2000s Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He kicked off the decade with immense critical acclaim, earning a European Film Award for Best Actor for his role in the raw drama Aberdeen (2000) and receiving the Telluride Film Festival’s Silver Medallion Award that same year in recognition of his overall body of work.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/dancer.jpg" alt="Dancer in the Dark">
+                        </div>
+                        <span class="img-caption">Dancer in the Dark</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/dog.jpg" alt="Dogville">
+                        </div>
+                        <span class="img-caption">Dogville</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/king.jpg" alt="King Arthur">
+                        </div>
+                        <span class="img-caption">King Arthur</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/pirates.jpg" alt="Pirates of the Caribbean">
+                        </div>
+                        <span class="img-caption">Pirates of the Caribbean</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/mamma.jpg" alt="Mamma Mia!">
+                        </div>
+                        <span class="img-caption">Mamma Mia!</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/angels.jpg" alt="Angels & Demons">
+                        </div>
+                        <span class="img-caption">Angels & Demons</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/aberdeen.jpg" alt="Aberdeen">
+                        </div>
+                        <span class="img-caption">Aberdeen</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2010s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2010s</h3>
+                <p class="era-description">
+                    During the 2010s, Stellan Skarsgård cemented his status as a global franchise staple while maintaining his deep roots in dark, challenging independent cinema. He kicked off the decade by joining the Marvel Cinematic Universe as Dr. Erik Selvig in Thor (2011) and The Avengers (2012), a blockbuster role he reprised multiple times throughout the decade. Simultaneously, he continued his intense partnership with Lars von Trier in Melancholia (2011) and the provocative Nymphomaniac (2013), alongside starring in gritty Nordic projects like In Order of Disappearance (2014). He successfully balanced family-friendly fare like Disney's live-action Cinderella (2015) and the joyful musical sequel Mamma Mia! Here We Go Again (2018) with harrowing dramatic work. By the end of the decade, Skarsgård reached a new pinnacle of critical acclaim on the small screen, winning a Golden Globe for his powerful performance in HBO’s acclaimed miniseries Chernobyl (2019).
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/tens.jpg" alt="Stellan Skarsgård 2010s Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He capped off the decade with immense critical acclaim, earning a Golden Globe Award for Best Supporting Actor for his role in the harrowing miniseries Chernobyl (2019) and receiving a Primetime Emmy nomination that same season in recognition of his powerful, nuanced performance.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/thor.jpg" alt="Thor">
+                        </div>
+                        <span class="img-caption">Thor</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/melancholia.jpg" alt="Melancholia">
+                        </div>
+                        <span class="img-caption">Melancholia</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/nym.jpg" alt="Nymphomaniac">
+                        </div>
+                        <span class="img-caption">Nymphomaniac</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/order.jpg" alt="In Order of Disappearance">
+                        </div>
+                        <span class="img-caption">Order of Disappearance</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/ella.jpg" alt="Cinderella">
+                        </div>
+                        <span class="img-caption">Cinderella</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/mia.jpg" alt="Mamma Mia! Here We Go Again">
+                        </div>
+                        <span class="img-caption">Mamma Mia! Here We Go Again</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/cher.jpg" alt="Chernobyl">
+                        </div>
+                        <span class="img-caption">Chernobyl</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2020s</h3>
+                <p class="era-description">
+                    During the 2020s, Stellan Skarsgård strengthened his reputation as a master character actor by balancing challenging arthouse projects with massive cinematic universes. He kicked off the decade with immense critical acclaim, winning a Golden Globe for his role in Chernobyl (2020) and later earning another Golden Globe win and an Academy Award nomination for the acclaimed drama Sentimental Value (2025). He also took on iconic roles in massive sci-fi properties, portraying the menacing villain Baron Vladimir Harkonnen in Denis Villeneuve's blockbuster epics Dune (2021) and Dune: Part Two (2024), before joining the critically acclaimed Star Wars universe as the revolutionary leader Luthen Rael in the hit series Andor (2022). By this point in his career, Skarsgård had become widely recognized as a towering presence capable of anchoring complex peak-television dramas and defining some of cinema's biggest modern blockbuster franchises.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/golden.jpg" alt="Stellan Skarsgård 2020s Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He reached a new peak of critical acclaim in the mid-2020s, winning a Golden Globe Award for Best Supporting Actor for his role as the estranged father Gustav in the celebrated comedy-drama Sentimental Value (2025) and making history as the first Best Supporting Actor Academy Award nominee for an international film in recognition of his brilliant performance.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/sentimental.jpg" alt="Sentimental Value">
+                        </div>
+                        <span class="img-caption">Sentimental Value</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/dune.jpg" alt="Dune">
+                        </div>
+                        <span class="img-caption">Dune</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/andor.jpg" alt="Andor">
+                        </div>
+                        <span class="img-caption">Andor</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Back to Top -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>

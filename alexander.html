@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Skarsgård - House of Skarsgård</title>
+    <link href="CSS/stellan.css" rel="stylesheet" type="text/css">
+    
+    <style>
+        /* --- KOD CSS UNTUK ANIMASI SCROLL REVEAL --- */
+        .reveal {
+            position: relative;
+            transform: translateY(50px);
+            opacity: 0;
+            transition: all 1.0s ease;
+        }
+
+        .reveal.active {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* --- KOD CSS UNTUK KESAN ZOOM HOVER --- */
+        /* Kesan Zoom pada Gambar Bahagian 'About' (Potret) */
+        .stellan-portrait-frame {
+            overflow: hidden;
+            border-radius: 8px;
+        }
+        .stellan-portrait-frame img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .stellan-portrait-frame:hover img {
+            transform: scale(1.08);
+        }
+
+        /* Kesan Zoom pada Gambar Galeri Setiap Era */
+        .skew-img-box {
+            overflow: hidden;
+        }
+        .skew-img-box img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .skew-item:hover .skew-img-box img,
+        .skew-img-box:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Kesan Zoom pada Bingkai Gambar Anugerah Setiap Era */
+        .award-portrait-frame-1980 {
+            overflow: hidden;
+        }
+        .award-portrait-frame-1980 img {
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .award-portrait-frame-1980:hover img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seksyen Hero -->
+    <section class="stellan-hero reveal">
+        <div class="stellan-bg-container">
+            <img src="img/alexmain.jpg" class="stellan-bg-img" alt="Alexander Skarsgård">
+        </div>
+
+        <nav class="stellan-nav">
+            <div class="nav-left">
+                <a href="index.html#home">Home</a>
+                <a href="#about">About</a>
+            </div>
+            <h1>House of Skarsgård</h1>
+            <div class="nav-right">
+                <a href="#filmography">Filmography and Career Highlights</a>
+            </div>
+        </nav>
+
+        <div class="stellan-title-box">
+            <h2>Alexander Skarsgård • born 1976</h2>
+        </div>
+    </section>
+
+    <!-- Seksyen About -->
+    <section id="about" class="stellan-about-section reveal">
+        <div class="stellan-about-container">
+            <div class="stellan-about-image-wrapper">
+                <div class="stellan-portrait-frame">
+                    <img src="img/alexabout.jpg" alt="Alexander Skarsgård Portrait">
+                </div>
+            </div>
+            <div class="stellan-about-content-box">
+                <h2>About</h2>
+                <p>Alexander Skarsgård is a Swedish actor known for his striking screen presence and versatility across television and film. From breakout roles in critically acclaimed miniseries to major Hollywood blockbusters, he has established himself as one of Scandinavia's most prominent international actors.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Biodata / Maklumat Peribadi -->
+    <section class="stellan-details-section reveal">
+        <div class="stellan-details-container">
+            <div class="detail-row">
+                <span class="detail-label">Full Name</span>
+                <span class="detail-value">Alexander Johan Hjalmar Skarsgård</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Born</span>
+                <span class="detail-value">25 August 1976</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Birthplace</span>
+                <span class="detail-value">Vällingby, Stockholm, Sweden</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Nationality</span>
+                <span class="detail-value">Swedish</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Occupation</span>
+                <span class="detail-value">Actor, Director</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Years Active</span>
+                <span class="detail-value">1984, 1989, 1999–Present</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">Known For</span>
+                <span class="detail-value">Zoolander, Generation Kill, True Blood, Big Little Lies, The Northman, Succession</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seksyen Filmography and Career Highlights -->
+    <section id="filmography" class="stellan-highlights-section">
+        <div class="highlights-container">
+            <h2 class="section-main-title reveal">Filmography and Career Highlights</h2>
+            
+            <!-- Era 2000s -->
+            <div class="era-block reveal">
+                <h3 class="era-year">2000s</h3>
+                <p class="era-description">
+                    During the 2000s, Alexander Skarsgård established himself as a versatile actor, transitioning from Swedish cinema to major American television and film. He gained early recognition with a Guldbagge Award nomination for The Dog Trick (Hundtricket, 2002) before co-directing and writing the award-winning short film To Kill a Child (Att döda ett barn, 2003). He later starred in The Last Drop (2006) and Exit (2006), showcasing his range in action and thriller roles. In 2008, he appeared as Sgt. Brad "Iceman" Colbert in HBO’s Generation Kill before joining the hit fantasy series True Blood as Eric Northman. By the end of the decade, Skarsgård had become a familiar face in acclaimed television dramas and internationally popular franchises.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/alexyoung.jpg" alt="Alexander Skarsgård Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He achieved immense critical acclaim as both a director and screenwriter at the 2003 Odense International Film Festival, capturing both the prestigious Grand Prix and the Press Award for his powerful short film To Kill a Child (Att döda ett barn, 2003) in recognition of his compelling directorial debut.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/dogtrick.jpg" alt="The Dog Trick">
+                        </div>
+                        <span class="img-caption">The Dog Trick</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/zoolander.jpg" alt="Zoolander">
+                        </div>
+                        <span class="img-caption">Zoolander</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/lastdrop.jpg" alt="The Last Drop">
+                        </div>
+                        <span class="img-caption">The Last Drop</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/exit.jpg" alt="Exit">
+                        </div>
+                        <span class="img-caption">Exit</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/generation.jpg" alt="Generation Kill">
+                        </div>
+                        <span class="img-caption">Generation Kill</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/true.jpg" alt="True Blood">
+                        </div>
+                        <span class="img-caption">True Blood</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2010s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2010s</h3>
+                <p class="era-description">
+                    During the 2010s, Alexander Skarsgård established his reputation as a leading man by balancing independent dramas with major Hollywood blockbusters and prestige television. He kicked off the decade by continuing his star-making run on HBO's True Blood (which concluded in 2014) and collaborating with Lars von Trier in the acclaimed sci-fi drama Melancholia (2011), before stepping into big-budget action films like Battleship (2012). He also starred in independent films such as The East (2013) and The Diary of a Teenage Girl (2015) before anchoring a massive global blockbuster as the title character in The Legend of Tarzan (2016). In 2017, he reached a new peak of critical acclaim on the small screen, winning a Primetime Emmy, a Golden Globe, and a Screen Actors Guild Award for his chilling performance as Perry Wright in HBO’s Big Little Lies. By the end of the decade, after starring in the acclaimed miniseries The Little Drummer Girl (2018) and the comedy Long Shot (2019), Skarsgård had become widely recognized as a towering presence capable of anchoring complex peak-television dramas and headlining major studio films.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/alexaward.jpg" alt="Alexander Skarsgård Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He achieved immense critical acclaim on the small screen during the late 2010s, capturing a Primetime Emmy, a Golden Globe, and a Screen Actors Guild Award for his chilling performance as Perry Wright in HBO’s hit miniseries Big Little Lies (2017) in recognition of his powerful and complex dramatic work.</h4>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/alexmelancholia.jpg" alt="Melancholia">
+                        </div>
+                        <span class="img-caption">Melancholia</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/battleship.jpg" alt="Battleship">
+                        </div>
+                        <span class="img-caption">Battleship</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/east.jpg" alt="The East">
+                        </div>
+                        <span class="img-caption">East</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/diary.jpg" alt="The Diary of a Teenage Girl">
+                        </div>
+                        <span class="img-caption">The Diary of a Teenage Girl</span>
+                    </div>
+                </div>
+
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/tarzan.jpg" alt="The Legend of Tarzan">
+                        </div>
+                        <span class="img-caption">The Legend of Tarzan</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/little.jpg" alt="Big Little Lies">
+                        </div>
+                        <span class="img-caption">Big Little Lies</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/drummer.jpg" alt="The Little Drummer Girl">
+                        </div>
+                        <span class="img-caption">The Little Drummer Girl</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/longshot.jpg" alt="Long Shot">
+                        </div>
+                        <span class="img-caption">Long Shot</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Era 2020s -->
+            <div class="era-block reveal" style="margin-top: 80px;">
+                <h3 class="era-year">2020s</h3>
+                <p class="era-description">
+                    During the 2020s, Alexander Skarsgård solidified his reputation as a transformative actor by balancing uncompromising arthouse cinema with massive blockbusters and peak television. He kicked off the decade by starring in the blockbuster Godzilla vs. Kong (2021) before anchoring the historical epic The Northman (2022). He further showcased his film range in acclaimed dramas like Passing (2021), Lee (2023), Infinity Pool (2023) and Pillion (2025). On television, Skarsgård reached a new peak of critical acclaim as the erratic tech mogul Lukas Matsson in HBO’s flagship drama Succession (2021–2023), earning multiple Emmy and Golden Globe nominations. By the middle of the decade, after taking on the titular lead role in the series Murderbot (2025), he had become widely recognized as a towering presence capable of effortlessly drifting between massive commercial hits and bold independent storytelling.
+                </p>
+
+                <div class="award-showcase">
+                    <div class="award-image-container">
+                        <div class="award-portrait-frame-1980">
+                            <img src="img/alexgrammy.jpg" alt="Alexander Skarsgård Award">
+                        </div>
+                    </div>
+                    <div class="award-text-box">
+                        <h4>He achieved immense critical acclaim on the small screen during the early 2020s, winning a Screen Actors Guild Award and earning multiple Emmy and Golden Globe nominations for his sharp, unpredictable performance as Lukas Matsson in HBO’s flagship drama Succession (2021–2023).</h4>
+                    </div>
+                </div>
+
+                <!-- Barisan Pertama Galeri 2020s -->
+                <div class="skewed-gallery" style="margin-bottom: 20px;">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/kong.jpg" alt="Godzilla vs. Kong">
+                        </div>
+                        <span class="img-caption">Godzilla vs. Kong</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/north.jpg" alt="The Northman">
+                        </div>
+                        <span class="img-caption">The Northman</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/passing.jpg" alt="Passing">
+                        </div>
+                        <span class="img-caption">Passing</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/lee.jpg" alt="Lee">
+                        </div>
+                        <span class="img-caption">Lee</span>
+                    </div>
+                </div>
+
+                <!-- Barisan Kedua Galeri 2020s -->
+                <div class="skewed-gallery">
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/infinity.jpg" alt="Infinity Pool">
+                        </div>
+                        <span class="img-caption">Infinity Pool</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/pillion.jpg" alt="Pillion">
+                        </div>
+                        <span class="img-caption">Pillion</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/succession.jpg" alt="Succession">
+                        </div>
+                        <span class="img-caption">Succession</span>
+                    </div>
+
+                    <div class="skew-item">
+                        <div class="skew-img-box">
+                            <img src="img/murderbot.jpg" alt="Murderbot">
+                        </div>
+                        <span class="img-caption">Murderbot</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Butang Kembali ke Atas (Back to Top) -->
+    <div class="back-to-top-container reveal">
+        <a href="#" class="back-to-top-btn">
+            <span class="arrow-icon">↑</span> BACK
+        </a>
+    </div>
+
+    <!-- Skrip JavaScript IntersectionObserver -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const reveals = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            reveals.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+
+</body>
+</html>
